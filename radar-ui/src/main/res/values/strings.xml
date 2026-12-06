@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="need_place">先设定观测位置。可以用手机定位，也可以搜索城市，或输入经纬度。拒绝定位权限也不影响后面两种。</string>
+</resources>
