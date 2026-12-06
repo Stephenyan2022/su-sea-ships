@@ -1,0 +1,35 @@
+# Build
+.gradle/
+build/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+output-metadata.json
+
+# Signing secrets and credentials. Source is MIT; never commit a keystore.
+*.jks
+*.keystore
+*.ks
+*.p12
+*.pfx
+*.ks_pass
+*.pass
+*password*
+*secret*
+*token*
+*.pem
+keystore.properties
+signing.properties
+google-services.json
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+local.properties
